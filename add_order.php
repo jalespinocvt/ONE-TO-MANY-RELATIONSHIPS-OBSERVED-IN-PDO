@@ -5,7 +5,7 @@
 </head>
 <body>
     <h2>Add Order</h2>
-    <form method="POST" action="../controllers/orderController.php">
+    <form method="POST" action="orderController.php">
         <label>Restaurant ID:</label><input type="number" name="restaurant_id"><br>
         <label>Customer Name:</label><input type="text" name="customer_name"><br>
         <label>Order Date:</label><input type="date" name="order_date"><br>

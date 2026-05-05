@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "food_delivery";
+$user = "root";   // default XAMPP username
+$pass = "";       // default XAMPP password is empty
+$dbname = "food_delivery";  // make sure this database exists in phpMyAdmin
 
 $conn = new mysqli($host, $user, $pass, $dbname);
 

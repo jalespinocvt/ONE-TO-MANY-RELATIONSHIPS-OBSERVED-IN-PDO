@@ -1,5 +1,5 @@
 <?php
-require_once 'config/db.php';
+require_once 'db.php';
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $restaurant_id = $_POST['restaurant_id'];
